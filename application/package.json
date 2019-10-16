@@ -4,7 +4,7 @@
   "description": "Creates manifest.json files for universalviewer",
   "main": "main.js",
   "scripts": {
-    "start": "node main.js",
+    "start": "node init && node main.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -15,7 +15,7 @@
     "manifest",
     "universalviewer"
   ],
-  "author": "Jürgen Platzer",
+  "author": "J\u00fcrgen Platzer",
   "license": "Apache-2.0",
   "bugs": {
     "url": "https://github.com/phaidra/phaidra-books/issues"
